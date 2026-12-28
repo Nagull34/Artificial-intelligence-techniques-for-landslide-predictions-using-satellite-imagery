@@ -1,0 +1,2 @@
+# Artificial-intelligence-techniques-for-landslide-predictions-using-satellite-imagery
+This project focuses on predicting landslides using Artificial Intelligence (AI), Machine Learning (ML), and satellite imagery. Landslides are natural disasters that can cause serious damage to human life, buildings, roads, and the environment. Early prediction of landslides can help reduce risks and improve disaster management.
